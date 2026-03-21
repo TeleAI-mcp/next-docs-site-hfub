@@ -1,2 +1,3 @@
-# next-docs-site-hfub
-Automated issue comment bot repository
+# Next Docs Site Hfub
+
+Automated issue comment bot repository.
